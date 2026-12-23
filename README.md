@@ -1,10 +1,10 @@
-# GeoVerio IP Lookup · 0.1.0
+# GeoVerio IP Lookup · 0.1.1
 
 Check an IP address manually from Tools without collecting visitor traffic.
 
 ## Install
 
-Use WordPress 6.5 or later with PHP 8.1 or later. Upload the plugin ZIP from the [GitHub release](https://github.com/GeoVerio/geoverio-wordpress/releases/tag/v0.1.0) under Plugins → Add New → Upload Plugin. Alternatively, copy `geoverio-wordpress.php` into `wp-content/plugins/geoverio-wordpress/`.
+Use WordPress 6.5 or later with PHP 8.1 or later. Upload the plugin ZIP from the [GitHub release](https://github.com/GeoVerio/geoverio-wordpress/releases/tag/v0.1.1) under Plugins → Add New → Upload Plugin. Alternatively, copy `geoverio-wordpress.php` into `wp-content/plugins/geoverio-wordpress/`.
 
 Set the server environment variable `GEOVERIO_API_KEY` using your host's secret manager. Add this line to `wp-config.php` above the WordPress bootstrap, once even when both integrations are installed.
 
@@ -26,4 +26,4 @@ The plugin stores a five-second staff cooldown transient. It creates no public l
 
 Run `php tests/plugin.php` with PHP CLI. The test uses WordPress stubs and performs no network requests. Verify activation and menu access in a staging WordPress site before deployment.
 
-No open-source license has been assigned to this release.
+Licensed under [GPL-2.0-or-later](LICENSE).

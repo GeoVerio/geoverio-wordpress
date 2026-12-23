@@ -2,7 +2,10 @@
 /**
  * Plugin Name: GeoVerio IP Lookup
  * Description: Check an IP address manually from Tools without collecting visitor traffic.
- * Version: 0.1.0
+ * Version: 0.1.1
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ * SPDX-License-Identifier: GPL-2.0-or-later
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: GeoVerio
